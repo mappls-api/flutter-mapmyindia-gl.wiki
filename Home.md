@@ -6,8 +6,9 @@
 
 In this section you will find documentation for 
 - Map SDK components for Flutter in MapmyIndia Flutter Map SDK is a framework for developers to consume our Map APIs within their applications, easily, and without having to develop such functionality from scratch.
+- Quick and Easy to integrate Widgets for Flutter in MapmyIndia Flutter Map SDK framework.
 
-This wiki will be continually enhanced to offer more insights and reference material on how to best utilize our flutter Maps SDK.
+This wiki will be continually enhanced to offer more insights and reference material on how to best utilize our widgets and flutter Maps SDK.
 
 This SDK contains information on implementation of MapmyIndia's Map tile based SDK and related components. RESTful API's implementation through flutter are in their own repository*.
 
