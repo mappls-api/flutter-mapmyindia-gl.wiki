@@ -9,7 +9,7 @@ In this section you will find documentation for
 
 This wiki will be continually enhanced to offer more insights and reference material on how to best utilize our flutter Maps SDK.
 
-This SDK contains information on implementation of MapmyIndia's Map tile based SDK and related components. RESTful API's implementation through react-native are in their own respository*.
+This SDK contains information on implementation of MapmyIndia's Map tile based SDK and related components. RESTful API's implementation through flutter are in their own repository*.
 
 Thank You
 
