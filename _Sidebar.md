@@ -6,3 +6,11 @@
    * [Enable/Disable Map Tilt Gesture](https://github.com/MapmyIndia/flutter-mapmyindia-gl/wiki/Map-UI-settings#enable-disable-map-tilt-gesture)
    * [Enable/Disable Zoom Gestures](https://github.com/MapmyIndia/flutter-mapmyindia-gl/wiki/Map-UI-settings#enabledisable-zoom-gesture)
    * [Set Min & Max Zoom Preference](https://github.com/MapmyIndia/flutter-mapmyindia-gl/wiki/Map-UI-settings#set-min--max-zoom-preference)
+- REST API Kit
+   * [Search API's](https://github.com/MapmyIndia/flutter-mapmyindia-gl/wiki/Search-API's)
+      - [Auto Suggest](https://github.com/MapmyIndia/flutter-mapmyindia-gl/wiki/Search-API's#auto-suggest)
+      - [Geocoding](https://github.com/MapmyIndia/flutter-mapmyindia-gl/wiki/Search-API's#geocoding)
+      - [Reverse Geocoding](https://github.com/MapmyIndia/flutter-mapmyindia-gl/wiki/Search-API's#reverse-geocoding)
+      - [Nearby Places](https://github.com/MapmyIndia/flutter-mapmyindia-gl/wiki/Search-API's#nearby-places)
+      - [Place Detail](https://github.com/MapmyIndia/flutter-mapmyindia-gl/wiki/Search-API's#place-details)
+      - [POI Along the Route](https://github.com/MapmyIndia/flutter-mapmyindia-gl/wiki/Search-API's#poi-along-the-route)
