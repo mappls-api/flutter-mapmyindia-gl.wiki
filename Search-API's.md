@@ -335,7 +335,7 @@ MapmyIndiaPlaceDetail(eLoc: "MMI000").callPlaceDetail().then((response) {
 
 1.  `eLoc(String)`: the id or eLoc of the place whose details are required. The 6-digit alphanumeric
     code for any location. (e.g. mmi000).
-## Place Detail with Sub Template based Configuration
+### Place Detail with Sub Template based Configuration
 
 The API is highly configurable to  configuration enables to provide the required set of attributes to the user on the basis of assigned sub templates.
 The default configuration with available with basic pay-as-you-go rates is that of `General Details` subtemplate.
