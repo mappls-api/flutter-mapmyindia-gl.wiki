@@ -23,3 +23,7 @@
    * [Adding MapmyIndia Keys](https://github.com/MapmyIndia/flutter-mapmyindia-gl/wiki/MapmyIndia-Search-Widget#adding-mapmyindia-keys)
    * [Place Autocomplete](https://github.com/MapmyIndia/flutter-mapmyindia-gl/wiki/MapmyIndia-Search-Widget#place-autocomplete)
    * [Place Picker](https://github.com/MapmyIndia/flutter-mapmyindia-gl/wiki/MapmyIndia-Search-Widget#place-picker)
+- [MapmyIndia Direction Widget](https://github.com/MapmyIndia/flutter-mapmyindia-gl/wiki/MapmyIndia-Direction-Widget)
+   * [Getting Started](https://github.com/MapmyIndia/flutter-mapmyindia-gl/wiki/MapmyIndia-Direction-Widget#getting-started)
+   * [Adding MapmyIndia Keys](https://github.com/MapmyIndia/flutter-mapmyindia-gl/wiki/MapmyIndia-Direction-Widget#adding-mapmyindia-keys)
+   * [Add Direction Widget](https://github.com/MapmyIndia/flutter-mapmyindia-gl/wiki/MapmyIndia-Direction-Widget#direction-widget)
