@@ -1,0 +1,8 @@
+- [Map UI Settings](https://github.com/MapmyIndia/flutter-mapmyindia-gl/wiki/Map-UI-settings)
+   * [Compass Settings](https://github.com/MapmyIndia/flutter-mapmyindia-gl/wiki/Map-UI-settings#compass-settings)
+   * [Logo Settings](https://github.com/MapmyIndia/flutter-mapmyindia-gl/wiki/Map-UI-settings#mapmyindia-logo-settings)
+   * [Enable/Disable Map Rotation Gessture](https://github.com/MapmyIndia/flutter-mapmyindia-gl/wiki/Map-UI-settings#enable-disable-map-rotation-gesture)
+   * [Enable/Disable Map Scrolling Gesture](https://github.com/MapmyIndia/flutter-mapmyindia-gl/wiki/Map-UI-settings#enabledisable-map-scrolling-gesture)
+   * [Enable/Disable Map Tilt Gesture](https://github.com/MapmyIndia/flutter-mapmyindia-gl/wiki/Map-UI-settings#enable-disable-map-tilt-gesture)
+   * [Enable/Disable Zoom Gestures](https://github.com/MapmyIndia/flutter-mapmyindia-gl/wiki/Map-UI-settings#enabledisable-zoom-gesture)
+   * [Set Min & Max Zoom Preference](https://github.com/MapmyIndia/flutter-mapmyindia-gl/wiki/Map-UI-settings#set-min--max-zoom-preference)
