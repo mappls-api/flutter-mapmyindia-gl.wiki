@@ -27,3 +27,7 @@
    * [Getting Started](https://github.com/MapmyIndia/flutter-mapmyindia-gl/wiki/MapmyIndia-Direction-Widget#getting-started)
    * [Adding MapmyIndia Keys](https://github.com/MapmyIndia/flutter-mapmyindia-gl/wiki/MapmyIndia-Direction-Widget#adding-mapmyindia-keys)
    * [Add Direction Widget](https://github.com/MapmyIndia/flutter-mapmyindia-gl/wiki/MapmyIndia-Direction-Widget#direction-widget)
+- [MapmyIndia Nearby Widget](https://github.com/MapmyIndia/flutter-mapmyindia-gl/wiki/MapmyIndia-Nearby-Widget)
+   * [Getting Started](https://github.com/MapmyIndia/flutter-mapmyindia-gl/wiki/MapmyIndia-Nearby-Widget#getting-started)
+   * [Adding MapmyIndia Keys](https://github.com/MapmyIndia/flutter-mapmyindia-gl/wiki/MapmyIndia-Nearby-Widget#adding-mapmyindia-keys)
+   * [Nearby Widget](https://github.com/MapmyIndia/flutter-mapmyindia-gl/wiki/MapmyIndia-Nearby-Widget#nearby-widget)
