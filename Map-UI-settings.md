@@ -5,11 +5,7 @@
 ## Introduction
 
 The **MapmyIndia Maps SDK** for **Flutter** gives developers the ability to adjust certain elements of the map's user interface (UI).
-Once a map has been correctly set up, obtain its UISettings object.
 
-Changes to gesture recognition, the compass, the MapmyIndia logo, and attribution can be made once you have the UISettings object.
-
-Changes made to UiSettings are immediately reflected on the map.
 
 # Compass Settings
 The Maps SDK contains a compass image, which appears on the map when the map is rotated in any direction.
