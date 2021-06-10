@@ -14,7 +14,6 @@
       - [Nearby Places](https://github.com/MapmyIndia/flutter-mapmyindia-gl/wiki/Search-API's#nearby-places)
       - [Place Detail](https://github.com/MapmyIndia/flutter-mapmyindia-gl/wiki/Search-API's#place-details)
       - [POI Along the Route](https://github.com/MapmyIndia/flutter-mapmyindia-gl/wiki/Search-API's#poi-along-the-route)
-
    * [Routes & Navigation API](https://github.com/MapmyIndia/flutter-mapmyindia-gl/wiki/Routes-&-Navigation-API)
      - [Routing API](https://github.com/MapmyIndia/flutter-mapmyindia-gl/wiki/Routes-&-Navigation-API#routing-api)
      - [Driving Distance Matrix API](https://github.com/MapmyIndia/flutter-mapmyindia-gl/wiki/Routes-&-Navigation-API#driving-distance-matrix-api)
