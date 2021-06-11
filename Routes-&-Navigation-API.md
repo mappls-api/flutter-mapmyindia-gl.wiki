@@ -36,8 +36,8 @@ MapmyIndiaDirection(origin: LatLng(28.594475, 77.202432),destination: LatLng(28.
     -   DirectionsCriteria.PROFILE_WALKING: Meant for pedestrian routing. Routing with this profile is restricted to route_adv only. region & rtype request parameters are not supported in pedestrian routing
     -   DirectionsCriteria.PROFILE_BIKING:Meant for two-wheeler routing. Routing with this profile is restricted to route_adv only. region & rtype request parameters are not supported in two-wheeler routing.
     -   DirectionsCriteria.PROFILE_TRUCKING:Meant for Truck routing. Routing with this profile is restricted to route_adv only. region & rtype request parameters are not supported in truck routing.
-2.  `resource(String)`:  **Below are the available resource:**
-    -   DirectionsCriteria.RESOURCE_ROUTE  **(Default)**: to calculate a route & its duration without considering traffic conditions.
+2.  `resource(String)`:  Below are the available resource:
+    -   DirectionsCriteria.RESOURCE_ROUTE is *Default*: to calculate a route & its duration without considering traffic conditions.
     -   DirectionsCriteria.RESOURCE_ROUTE_ETA get the updated duration of a route considering live traffic; Applicable for India only "region=ind" and "rtype=1" is not supported. This is different from route_traffic; since this doesn't search for a route considering traffic, it only applies delays to the default route.
     -   DirectionsCriteria.RESOURCE_ROUTE_TRAFFIC:  
         to search for routes considering live traffic; Applicable for India only “region=ind” and “rtype=1” is not supported
@@ -55,7 +55,7 @@ MapmyIndiaDirection(origin: LatLng(28.594475, 77.202432),destination: LatLng(28.
 8.  `radiuses(List<double>)`: Limits the search to given radius in meters. For all way-points including start and end points.
 9.  `geometries(String)`: This parameter used to change the route geometry format/density (influences overview and per step).Below are the available value:
     -   DirectionsCriteria.GEOMETRY_POLYLINE: with 5 digit precision
-    -   DirectionsCriteria.GEOMETRY_POLYLINE6  **(Default)**: with 6 digit precision
+    -   DirectionsCriteria.GEOMETRY_POLYLINE6 *(Default)*: with 6 digit precision
 ### Response Parameters
 
 1.  `code`  (String): if request is successful, response is .ok.. Else, see the service dependent and general status codes. In case of error, .NoRoute. code is supported (in addition to the general ones) which means .no route found..
@@ -140,9 +140,9 @@ MapmyIndiaDistanceMatrix(sources: ["77.89,28.777"], destinations: ["MMI000"]).ca
 
 #### Optional Parameter
 
-1.  `profile(String)`  :  **Only supports**  DistanceCriteria.PROFILE_DRIVING.
-2.  `resource(Strng)`:  **Below are the available value:**
-    -   DistanceCriteria.RESOURCE_DISTANCE  **(Default)**: to calculate the route & duration without considering traffic conditions.
+1.  `profile(String)`  :  Only supports  DistanceCriteria.PROFILE_DRIVING.
+2.  `resource(Strng)`:  Below are the available value:
+    -   DistanceCriteria.RESOURCE_DISTANCE  *Default*: to calculate the route & duration without considering traffic conditions.
     -   DistanceCriteria.RESOURCE_DISTANCE_ETA: to get the updated duration considering live traffic; Applicable for India only “region=ind” and “rtype=1” is not supported. This is different from distance_matrix_traffic; since this doesn't search for a route considering traffic, it only applies delays to the default route.
     -   DistanceCriteria.RESOURCE_DISTANCE_TRAFFIC: to search for routes considering live traffic; Applicable for India only “region=ind” and “rtype=1” is not supported
 
