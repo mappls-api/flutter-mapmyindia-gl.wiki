@@ -31,8 +31,8 @@ MapmyIndiaDirection(origin: LatLng(28.594475, 77.202432),destination: LatLng(28.
 
 #### Optional Parameter
 
-1.  `profile(String)`:  **Below are the available profile:**
-    -   DirectionsCriteria.PROFILE_DRIVING  **(Default)**:Meant for car routing
+1.  `profile(String)`:  Below are the available profile:
+    -   DirectionsCriteria.PROFILE_DRIVING is *Default* :Meant for car routing
     -   DirectionsCriteria.PROFILE_WALKING: Meant for pedestrian routing. Routing with this profile is restricted to route_adv only. region & rtype request parameters are not supported in pedestrian routing
     -   DirectionsCriteria.PROFILE_BIKING:Meant for two-wheeler routing. Routing with this profile is restricted to route_adv only. region & rtype request parameters are not supported in two-wheeler routing.
     -   DirectionsCriteria.PROFILE_TRUCKING:Meant for Truck routing. Routing with this profile is restricted to route_adv only. region & rtype request parameters are not supported in truck routing.
@@ -42,19 +42,18 @@ MapmyIndiaDirection(origin: LatLng(28.594475, 77.202432),destination: LatLng(28.
     -   DirectionsCriteria.RESOURCE_ROUTE_TRAFFIC:  
         to search for routes considering live traffic; Applicable for India only “region=ind” and “rtype=1” is not supported
 3.  `steps(bool)`:Return route steps for each route leg. Possible values are true/false. By default it will be used as false.
-4.  `overview(String)`: Add overview geometry either full, simplified according to highest zoom level it could be display on, or not at all.  **Below are the available value:**
+4.  `overview(String)`: Add overview geometry either full, simplified according to highest zoom level it could be display on, or not at all. Below are the available value:
     -   DirectionsCriteria.OVERVIEW_FULL
     -   DirectionsCriteria.OVERVIEW_FALSE
     -   DirectionsCriteria.OVERVIEW_SIMPLIFIED
-5.  `excludes(List<String>)`: Additive list of road classes to avoid, order does not matter.  **Below are the available value:**
-    -   DirectionsCriteria.EXCLUDE_FERRY
+5.  `excludes(List<String>)`: Additive list of road classes to avoid, order does not matter.  Below are the available value:   -   DirectionsCriteria.EXCLUDE_FERRY
     -   DirectionsCriteria.EXCLUDE_MOTORWAY
     -   DirectionsCriteria.EXCLUDE_TOLL
 6.  `waypoint(List<LatLng>)`: pass single waypoint at a time
     -   waypoint also takes eLoc in parameter eg.,  `waypointELoc(["MMI000"])`
 7.  `alternatives(bool)`: Search for alternative routes.
 8.  `radiuses(List<double>)`: Limits the search to given radius in meters. For all way-points including start and end points.
-9.  `geometries(String)`: This parameter used to change the route geometry format/density (influences overview and per step).**Below are the available value:**
+9.  `geometries(String)`: This parameter used to change the route geometry format/density (influences overview and per step).Below are the available value:
     -   DirectionsCriteria.GEOMETRY_POLYLINE: with 5 digit precision
     -   DirectionsCriteria.GEOMETRY_POLYLINE6  **(Default)**: with 6 digit precision
 ### Response Parameters
