@@ -17,6 +17,7 @@
    * [Routes & Navigation API](https://github.com/MapmyIndia/flutter-mapmyindia-gl/wiki/Routes-&-Navigation-API)
      - [Routing API](https://github.com/MapmyIndia/flutter-mapmyindia-gl/wiki/Routes-&-Navigation-API#routing-api)
      - [Driving Distance Matrix API](https://github.com/MapmyIndia/flutter-mapmyindia-gl/wiki/Routes-&-Navigation-API#driving-distance-matrix-api)
+- [ELocation Strategy](https://github.com/MapmyIndia/flutter-mapmyindia-gl/wiki/ELocation-Strategy)
 - [MapmyIndia Search Widget](https://github.com/MapmyIndia/flutter-mapmyindia-gl/wiki/MapmyIndia-Search-Widget)
    * [Getting Started](https://github.com/MapmyIndia/flutter-mapmyindia-gl/wiki/MapmyIndia-Search-Widget#getting-started)
    * [Adding MapmyIndia Keys](https://github.com/MapmyIndia/flutter-mapmyindia-gl/wiki/MapmyIndia-Search-Widget#adding-mapmyindia-keys)
