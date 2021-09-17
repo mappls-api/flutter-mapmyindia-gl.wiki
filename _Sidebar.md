@@ -9,8 +9,6 @@
 - [Set MapmyIndia Maps style](https://github.com/MapmyIndia/flutter-mapmyindia-gl/wiki/Set-MapmyIndia-Style)
    * [List of Available Styles](https://github.com/MapmyIndia/flutter-mapmyindia-gl/wiki/Set-MapmyIndia-Style#list-of-available-styles)
    * [Set MapmyIndia Style](https://github.com/MapmyIndia/flutter-mapmyindia-gl/wiki/Set-MapmyIndia-Style#set-mapmyindia-style)
-   * [To enable/disable last selected style](https://github.com/MapmyIndia/flutter-mapmyindia-gl/wiki/Set-MapmyIndia-Style#to-enabledisable-last-selected-style)
-   * [Get Selected style]()https://github.com/MapmyIndia/flutter-mapmyindia-gl/wiki/Set-MapmyIndia-Style#get-selected-style
 - REST API Kit
    * [Search API's](https://github.com/MapmyIndia/flutter-mapmyindia-gl/wiki/Search-API's)
       - [Auto Suggest](https://github.com/MapmyIndia/flutter-mapmyindia-gl/wiki/Search-API's#auto-suggest)
